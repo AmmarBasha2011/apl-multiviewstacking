@@ -1,0 +1,20 @@
+{
+  "name": "multiviewstacking",
+  "package": "multiviewstacking",
+  "version": "1.0.0",
+  "title": "مكتبة multiviewstacking — مكتبة multiviewstacking للغة APL للغة APL",
+  "description": "مكتبة multiviewstacking للغة APL. كلمات عربية للغة APL تلف حزمة multiviewstacking.",
+  "entry": "multiviewstacking_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "multiviewstacking"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "multiviewstacking"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-multiviewstacking"
+}
