@@ -3,7 +3,7 @@
  "package": "multiviewstacking",
  "version": "1.0.0",
  "title": "مكتبة multiviewstacking للغة APL",
- "description": "مكتبة multiviewstacking للغة APL. كلمات عربية للغة APL تلف حزمة multiviewstacking.",
+ "description": "تجميع النماذج متعددة العرض بأسماء عربية: التدريب والتنبؤ وبيانات الأمثلة.",
  "entry": "multiviewstacking_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
